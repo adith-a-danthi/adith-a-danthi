@@ -1,45 +1,37 @@
-<h1 align="center">Hi 👋, I'm Adith A Danthi</h1>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/waves-still.png">
+  <img src="./assets/waves.webp" width="100%" alt="Blue waves rolling under a pale sun, drawn in dithered pixels">
+</picture>
 
-Full-stack software engineer with over 3 years of experience building intuitive, user-friendly web applications. Quick learner and dedicated worker with a passion for design and problem-solving.
+# Hi, I'm Adith
 
-### Skills
-#### Frontend Technologies
-![HTML](https://img.shields.io/badge/HTML-black?style=for-the-badge&logo=HTML5)
-![CSS](https://img.shields.io/badge/CSS-black?style=for-the-badge&logo=CSS3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
-![SASS](https://img.shields.io/badge/SASS-black?style=for-the-badge&logo=SASS)
-![Vue.js](https://img.shields.io/badge/Vue.js-black?style=for-the-badge&logo=Vue.js)
-![Nuxt.js](https://img.shields.io/badge/Nuxt.js-black?style=for-the-badge&logo=Nuxt.js)
-![React.js](https://img.shields.io/badge/React.js-black?style=for-the-badge&logo=React)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=Next.js)
-![TypeScript](https://img.shields.io/badge/TypeScript-black?style=for-the-badge&logo=typescript)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-black?style=for-the-badge&logo=tailwindcss)
-![Chakra UI](https://img.shields.io/badge/chakra-black?style=for-the-badge&logo=chakraui)
-![Vuetify](https://img.shields.io/badge/Vuetify-black?style=for-the-badge&logo=vuetify)
-![Redux](https://img.shields.io/badge/redux-black?style=for-the-badge&logo=redux)
+Senior software engineer at [Okta](https://github.com/okta). I build across the stack, with a soft spot for frontend and design.
 
-#### Mobile Development
-![Android](https://img.shields.io/badge/Android-black?style=for-the-badge&logo=Android)
-![Kotlin](https://img.shields.io/badge/Kotlin-black?style=for-the-badge&logo=Kotlin)
-![Java](https://img.shields.io/badge/Java-black?style=for-the-badge&logo=Java)
+<p>
+  <img src="./assets/skills/typescript.svg" height="34" alt="TypeScript" title="TypeScript">
+  <img src="./assets/skills/javascript.svg" height="34" alt="JavaScript" title="JavaScript">
+  <img src="./assets/skills/python.svg" height="34" alt="Python" title="Python">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/react-dark.svg"><img src="./assets/skills/react-light.svg" height="34" alt="React" title="React"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/next-dark.svg"><img src="./assets/skills/next-light.svg" height="34" alt="Next.js" title="Next.js"></picture>
+  <img src="./assets/skills/tailwind.svg" height="34" alt="Tailwind" title="Tailwind">
+  <img src="./assets/skills/vue.svg" height="34" alt="Vue" title="Vue">
+  <img src="./assets/skills/nuxt.svg" height="34" alt="Nuxt" title="Nuxt">
+  <img src="./assets/skills/hono.svg" height="34" alt="Hono" title="Hono">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/express-dark.svg"><img src="./assets/skills/express-light.svg" height="34" alt="Express" title="Express"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/flask-dark.svg"><img src="./assets/skills/flask-light.svg" height="34" alt="Flask" title="Flask"></picture>
+  <img src="./assets/skills/postgresql.svg" height="34" alt="PostgreSQL" title="PostgreSQL">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/mongodb-dark.svg"><img src="./assets/skills/mongodb-light.svg" height="34" alt="MongoDB" title="MongoDB"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/mysql-dark.svg"><img src="./assets/skills/mysql-light.svg" height="34" alt="MySQL" title="MySQL"></picture>
+  <img src="./assets/skills/docker.svg" height="34" alt="Docker" title="Docker">
+  <img src="./assets/skills/git.svg" height="34" alt="Git" title="Git">
+  <img src="./assets/skills/firebase.svg" height="34" alt="Firebase" title="Firebase">
+  <img src="./assets/skills/go.svg" height="34" alt="Go" title="Go">
+  <img src="./assets/skills/java.svg" height="34" alt="Java" title="Java">
+  <img src="./assets/skills/kotlin.svg" height="34" alt="Kotlin" title="Kotlin">
+  <img src="./assets/skills/android.svg" height="34" alt="Android" title="Android">
+</p>
 
-#### Backend Technologies
-![Go](https://img.shields.io/badge/Go-black?style=for-the-badge&logo=Go)
-![Python](https://img.shields.io/badge/Python-black?style=for-the-badge&logo=Python)
-![Flask](https://img.shields.io/badge/Flask-black?style=for-the-badge&logo=Flask)
-![Express.js](https://img.shields.io/badge/Express.js-black?style=for-the-badge&logo=express)
-![MongoDB](https://img.shields.io/badge/MongoDB-black?style=for-the-badge&logo=MongoDB)
-![MySQL](https://img.shields.io/badge/MySQL-black?style=for-the-badge&logo=MySQL&logoColor=1E8CBE)
-![Postgres](https://img.shields.io/badge/Postgresql-black?style=for-the-badge&logo=Postgresql)
-
-#### Other Technologies
-![Git](https://img.shields.io/badge/Git-black?style=for-the-badge&logo=Git)
-![Firebase](https://img.shields.io/badge/Firebase-black?style=for-the-badge&logo=Firebase)
-![Docker](https://img.shields.io/badge/Docker-black?style=for-the-badge&logo=docker)
-![Markdown](https://img.shields.io/badge/Markdown-black?style=for-the-badge&logo=markdown)
-
-### Let's Connect
-[<img src="https://img.shields.io/badge/Twitter-1DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" />](https://twitter.com/adith_danthi)
-[<img src="https://img.shields.io/badge/LinkedIn-0A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/adith-a-danthi/)
-[<img src="https://img.shields.io/badge/Email-EA4335.svg?&style=for-the-badge&logo=gmail&logoColor=white">](mailto:adith.danthi@gmail.com)
-[<img src ="https://img.shields.io/badge/Portfolio-%231877F2.svg?&style=for-the-badge&logo=&logoColor=white%22&label=">](https://adith.dev/)
+<p>
+  <a href="https://adith.dev/"><img src="./assets/links/website.svg" height="34" alt="adith.dev"></a>
+  <a href="mailto:contact@adith.dev"><img src="./assets/links/email.svg" height="34" alt="Email me at contact@adith.dev"></a>
+</p>
